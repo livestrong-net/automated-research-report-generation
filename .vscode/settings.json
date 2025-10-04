@@ -1,0 +1,8 @@
+{
+  // Point VS Code to the project's virtual environment Python executable
+  "python.defaultInterpreterPath": "/Users/santosh/automated-research-report-generation/.venv/bin/python",
+  // Fallback/legacy setting in case an older extension reads it
+  "python.pythonPath": "/Users/santosh/automated-research-report-generation/.venv/bin/python",
+  // Help the Python extension find virtual environments located in the workspace
+  "python.venvPath": "/Users/santosh/automated-research-report-generation"
+}
